@@ -1,7 +1,7 @@
 <a href="https://alvaner.site"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-s-still.webp"><source media="(max-width: 600px)" srcset="assets/hero-s.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><img src="assets/hero.webp" width="100%" alt="Alvaner, software developer. Web platforms, Windows tools and Android apps."></picture></a>
 
-<a href="https://alvaner.site/work"><picture><source media="(max-width: 600px)" srcset="assets/build-s.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/build-still.webp"><img src="assets/build.webp" width="100%" alt="What I build. C# and .NET: Windows tools and desktop editors. TypeScript and React: web platforms and admin panels. Python: backend services, automation, scripted 3D. Kotlin and Java: Android apps for Bluetooth devices. Lua: FiveM resources and in-game editors. Selected work."></picture></a>
-
 <a href="https://t.me/Alvanerq"><picture><source media="(max-width: 600px)" srcset="assets/contact-s.webp"><img src="assets/contact.webp" width="100%" alt="Get in touch on Telegram, @Alvanerq"></picture></a>
 
 <p align="center"><a href="https://alvaner.site"><img src="assets/site.webp" width="140" alt="alvaner.site"></a>&nbsp;&nbsp;<a href="https://discord.com/users/631151743266455552"><img src="assets/discord.webp" width="140" alt="Discord"></a></p>
+
+<a href="https://github.com/alvaner?tab=repositories"><picture><source media="(max-width: 600px)" srcset="assets/build-s.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/build-still.webp"><img src="assets/build.webp" width="100%" alt="What I build. C# and .NET: Windows tools and desktop editors. TypeScript and React: web platforms and admin panels. Python: backend services, automation, scripted 3D. Kotlin and Java: Android apps for Bluetooth devices. Lua: FiveM resources and in-game editors. Selected work."></picture></a>
