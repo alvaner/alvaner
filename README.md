@@ -1,59 +1,17 @@
-<div align="center">
+<a href="https://alvaner.site"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-s-still.webp"><source media="(max-width: 600px)" srcset="assets/hero-s.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><img src="assets/hero.webp" width="100%" alt="Alvaner, software developer. Web platforms, Windows tools and Android apps."></picture></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=alvaner;Full-stack+web+platforms;Scripting+%26+automation;Security+%26+licensing" alt="typing banner" />
+<picture><source media="(max-width: 600px)" srcset="assets/build-s.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/build-still.webp"><img src="assets/build.webp" width="100%" alt="What I build. C# and .NET: Windows tools and desktop editors. TypeScript and React: web platforms and admin panels. Python: backend services, automation, scripted 3D. Kotlin and Java: Android apps for Bluetooth devices. Lua: FiveM resources and in-game editors."></picture>
 
-<p>
-  <img src="https://img.shields.io/badge/FiveM-Game%20Dev-6366F1?style=flat-square" alt="fivem"/>
-  <img src="https://img.shields.io/badge/Web%20%26%20Mobile-Full--stack-6366F1?style=flat-square" alt="web"/>
-  <img src="https://img.shields.io/badge/.NET-Backend-6366F1?style=flat-square" alt="dotnet"/>
-  <img src="https://img.shields.io/badge/Scripting-Automation-111827?style=flat-square" alt="automation"/>
-  <img src="https://img.shields.io/badge/Open%20to-Commissions-111827?style=flat-square" alt="commissions"/>
-</p>
+<a href="https://alvaner.site/project.html?id=vexter"><picture><source media="(max-width: 600px)" srcset="assets/vexter-s.webp"><img src="assets/vexter.webp" width="100%" alt="VexTer Editor, a 3D tournament planner for GTA V. Made with Imkkey, based on CodeWalker by dexyfex."></picture></a>
 
-</div>
+<a href="https://alvaner.site/project.html?id=vexter-web"><picture><source media="(max-width: 600px)" srcset="assets/vexter-web-s.webp"><img src="assets/vexter-web.webp" width="100%" alt="VexTer Web. Website, backend and Discord bot with one shared team map. Made with Imkkey."></picture></a>
 
----
+<a href="https://alvaner.site/project.html?id=respace"><picture><source media="(max-width: 600px)" srcset="assets/respace-s.webp"><img src="assets/respace.webp" width="100%" alt="ReSpace, a 3D bathroom configurator. Tile, paint and fixtures in one room."></picture></a>
 
-### What I build
+<a href="https://github.com/alvaner/VANIR"><picture><source media="(max-width: 600px)" srcset="assets/vanir-s.webp"><img src="assets/vanir.webp" width="100%" alt="VANIR, an in-game zone editor for FiveM. Draw a shape, export it as code."></picture></a>
 
-- Full-stack web platforms: account systems, licensing, admin panels, cloud storage, sharing and per-user quotas.
-- Android and system tooling: earbud gesture remapping, LSPosed modules, offline voice features and device integrations.
-- Desktop utilities and automation: Qt / WinForms tools, Selenium workflows, native Windows interop and tray utilities.
-- FiveM resources and game editors: standalone systems, ESX / QBCore / Qbox bridges, Three.js tooling and spatial geometry.
-- Security-sensitive systems: RSA-PSS, HMAC with replay protection, HWID licensing, Ed25519 command signing and WSS-connected agents.
+<a href="https://github.com/alvaner/PinTop"><picture><source media="(max-width: 600px)" srcset="assets/pintop-s.webp"><img src="assets/pintop.webp" width="100%" alt="PinTop, a Windows tray utility that keeps any window on top with one shortcut."></picture></a>
 
----
+<a href="https://t.me/Alvanerq"><picture><source media="(max-width: 600px)" srcset="assets/contact-s.webp"><img src="assets/contact.webp" width="100%" alt="Get in touch on Telegram, @Alvanerq"></picture></a>
 
-### Selected public work
-
-- [VANIR](https://github.com/alvaner/VANIR) · Free FiveM zone editor. Draw a shape in-game and export ox_lib, PolyZone or plain Lua.
-- [PinTop](https://github.com/alvaner/PinTop) · Small Windows tray utility that toggles always-on-top for the focused window.
-- [alvaner.site](https://alvaner.site) · My personal site.
-
----
-
-### Tech Stack
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=lua,python,cs,cpp,java,kotlin,go,rust" alt="languages" height="48"/>
-
-**Web and mobile**
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,html,css" alt="frontend" height="48"/>
-
-**Backend, data and tooling**
-
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,flask,postgres,sqlite,threejs,docker,linux" alt="backend, data and tooling" height="48"/>
-
----
-
-### Contact
-
-<div align="center">
-
-<a href="https://alvaner.site"><img src="https://img.shields.io/badge/alvaner.site-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="website"/></a>
-<a href="https://t.me/Alvanerq"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="telegram"/></a>
-<a href="https://discord.com/users/Alvaner"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord"/></a>
-
-</div>
+<p align="center"><a href="https://alvaner.site"><img src="assets/site.webp" width="160" alt="alvaner.site"></a>&nbsp;&nbsp;<a href="https://discord.com/users/631151743266455552"><img src="assets/discord.webp" width="160" alt="Discord"></a></p>
